@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.vscode/
+.idea/
+vault.enc
+.master_hash
+*.log
+.DS_Store
+Thumbs.db
